@@ -1,133 +1,169 @@
-# Caderno de Estudos: Engenharia de Prompts com NotebookLM
+Engenharia de Prompts e Parâmetros de Inferência utilizando NotebookLM
+Sobre o Projeto
 
-## Sobre o projeto
+Este repositório documenta meus estudos sobre Engenharia de Prompts e Parâmetros de Inferência utilizando o NotebookLM como ferramenta de apoio à aprendizagem.
 
-Este repositório foi criado para documentar meu processo de aprendizagem sobre Engenharia de Prompts e Parâmetros de Inferência utilizando o NotebookLM como ferramenta de apoio aos estudos.
+O objetivo é consolidar conhecimentos sobre como interagir de forma eficiente com modelos de Inteligência Artificial Generativa, registrando fontes de estudo, experimentos realizados, dificuldades encontradas e um guia de referência para consultas futuras.
 
-O objetivo deste projeto é registrar o caminho percorrido durante o desafio da DIO, reunindo fontes de estudo, experimentos realizados, dificuldades encontradas, aprendizados obtidos e um conjunto de materiais que possam ser reutilizados em futuras consultas.
+Objetivos
 
----
+Ao desenvolver este projeto, busquei:
 
-## Objetivos
+Compreender os fundamentos da Engenharia de Prompts;
+Conhecer os principais parâmetros de inferência utilizados em modelos generativos;
+Aprender a utilizar o NotebookLM como ferramenta de organização do conhecimento;
+Documentar experimentos realizados durante os estudos;
+Criar um material de consulta para futuras aplicações profissionais.
+Ferramenta utilizada
+NotebookLM
+GitHub
+Modelos de IA Generativa
+Curadoria de Fontes
 
-* Compreender os principais conceitos da Engenharia de Prompts.
-* Conhecer os parâmetros de inferência utilizados em modelos de linguagem (LLMs).
-* Aprender a formular prompts mais claros e eficientes.
-* Utilizar o NotebookLM para organizar informações e apoiar o processo de aprendizagem.
-* Construir um miniguia de estudos para consultas futuras.
+Durante os estudos foram utilizados os seguintes materiais como base para o NotebookLM:
 
----
+Prompt Engineering Guide
+https://www.promptingguide.ai/pt
+Google Cloud - IA Generativa
+https://docs.cloud.google.com/docs/generative-ai?hl=pt-br
+IBM Think - Prompt Engineering
+https://www.ibm.com/br-pt/think/topics/prompt-engineering
+IBM Think - AI Inference
+https://www.ibm.com/br-pt/think/topics/ai-inference
+Engenharia de Prompts
 
-## Fontes de estudo
+Durante os estudos foram realizados diversos testes para compreender como pequenas alterações nos prompts impactam a qualidade das respostas produzidas pela IA.
 
-As fontes abaixo serão utilizadas ao longo do projeto e poderão ser complementadas durante os estudos.
+Prompt 1
 
-| Fonte                                   | Descrição                                                         |
-| --------------------------------------- | ----------------------------------------------------------------- |
-| Prompt Engineering Guide                | Guia com técnicas e boas práticas para elaboração de prompts.     |
-| Documentação da OpenAI                  | Referência sobre modelos de linguagem, prompting e IA generativa. |
-| Documentação do Google AI               | Material sobre IA generativa e criação de prompts.                |
-| Material sobre parâmetros de inferência | Conteúdo sobre Temperature, Top-p, Top-k e outros parâmetros.     |
+Objetivo
 
----
+Entender o conceito de Engenharia de Prompts.
 
-## Processo de estudo
+Prompt
 
-O estudo será desenvolvido nas seguintes etapas:
+Explique o que é Engenharia de Prompts de forma simples e apresente exemplos práticos.
 
-1. Seleção das fontes de pesquisa.
-2. Organização das fontes no NotebookLM.
-3. Formulação de perguntas e testes de diferentes prompts.
-4. Comparação das respostas obtidas.
-5. Registro dos principais aprendizados.
-6. Elaboração do miniguia de estudos.
+Resultado
 
----
+A resposta apresentou uma definição clara, exemplos e aplicações.
 
-## Testes de prompts
+Aprendizado
 
-Esta seção será preenchida durante os estudos.
+Prompts objetivos produzem respostas mais organizadas.
 
-### Teste 1
+Prompt 2
 
-**Objetivo:**
+Objetivo
 
-**Prompt utilizado:**
+Comparar diferentes parâmetros de inferência.
 
-**Resultado obtido:**
+Prompt
 
-**O que aprendi:**
+Explique a diferença entre Temperature, Top-p e Top-k utilizando exemplos.
 
----
+Resultado
 
-### Teste 2
+A IA apresentou uma comparação detalhada entre os parâmetros.
 
-**Objetivo:**
+Aprendizado
 
-**Prompt utilizado:**
+Solicitar comparações facilita a compreensão dos conceitos.
 
-**Resultado obtido:**
+Prompt 3
 
-**O que aprendi:**
+Objetivo
 
----
+Produzir um resumo para revisão.
 
-## Dificuldades encontradas
+Prompt
 
-Esta seção registrará os problemas encontrados durante o uso do NotebookLM e as estratégias utilizadas para melhorar os resultados.
+Crie um resumo em tópicos sobre Engenharia de Prompts contendo apenas os conceitos essenciais.
 
-Exemplos:
+Resultado
 
-* Respostas muito genéricas.
-* Falta de contexto no prompt.
-* Necessidade de especificar melhor o formato da resposta.
-* Diferenças entre respostas para prompts semelhantes.
+Foi produzido um resumo organizado e fácil de revisar.
 
----
+Aprendizado
 
-## Miniguia de estudos
+Especificar o formato esperado melhora significativamente a qualidade da resposta.
 
-### Resumo
+Troubleshooting (Cicatrizes do Projeto)
 
-*Esta seção será construída ao longo do projeto.*
+Durante os testes foram identificadas algumas dificuldades:
 
----
+Problema	Solução
+Prompts muito genéricos produziam respostas superficiais	Tornar o prompt mais específico
+Perguntas muito longas geravam respostas confusas	Dividir a solicitação em etapas
+Solicitações sem contexto resultavam em informações pouco relevantes	Fornecer contexto antes da pergunta
+Respostas extensas dificultavam a revisão	Solicitar resumos ou listas em tópicos
+Miniguia de Estudos
+Resumo
+Engenharia de Prompts
 
-### Principais conceitos
+É a prática de elaborar instruções claras para obter respostas mais precisas de modelos de IA.
 
-* Engenharia de Prompts
-* Prompt
-* LLM
-* Token
-* Contexto
-* Inferência
-* Temperature
-* Top-p
-* Top-k
-* Context Window
+Boas práticas:
 
----
+fornecer contexto;
+definir objetivo;
+informar formato esperado;
+utilizar exemplos;
+revisar e testar diferentes versões.
+Parâmetros de Inferência
 
-## Glossário
+Os parâmetros controlam a forma como o modelo gera respostas.
 
-| Conceito    | Definição                            |
-| ----------- | ------------------------------------ |
-| Prompt      | A ser preenchido durante os estudos. |
-| Token       | A ser preenchido durante os estudos. |
-| LLM         | A ser preenchido durante os estudos. |
-| Inferência  | A ser preenchido durante os estudos. |
-| Temperature | A ser preenchido durante os estudos. |
-| Top-p       | A ser preenchido durante os estudos. |
-| Top-k       | A ser preenchido durante os estudos. |
+Principais parâmetros:
 
----
+Temperature
+Top-p
+Top-k
+Tokens máximos
+Penalidade por frequência
+Penalidade por presença
+Glossário
+Conceito	Definição
+Prompt	Instrução enviada ao modelo de IA
+Engenharia de Prompts	Técnica de construção de prompts eficientes
+LLM	Large Language Model
+Inferência	Processo pelo qual a IA gera respostas
+Temperature	Controla a criatividade das respostas
+Top-p	Limita a escolha das palavras pela probabilidade acumulada
+Top-k	Limita a quantidade de palavras candidatas
+Token	Unidade básica processada pelo modelo
+Hallucination	Resposta incorreta apresentada como verdadeira
+Prompts reutilizáveis
+Para aprender um tema
 
-## Biblioteca de prompts
+Explique este assunto como se eu fosse iniciante.
 
-Ao final do projeto, esta seção reunirá os prompts que apresentaram os melhores resultados e que poderão ser reutilizados em novos estudos.
+Para resumir
 
----
+Faça um resumo em tópicos destacando apenas os conceitos principais.
 
-## Considerações finais
+Para comparar
 
-Este projeto representa meu processo de aprendizagem sobre Engenharia de Prompts e Parâmetros de Inferência. Mais do que apresentar respostas prontas, o objetivo é documentar a evolução dos estudos, os experimentos realizados e os conhecimentos adquiridos ao longo do desafio.
+Compare os conceitos A e B utilizando uma tabela.
+
+Para estudar
+
+Elabore cinco perguntas e respostas sobre este assunto.
+
+Para aprofundar
+
+Explique este conceito utilizando exemplos práticos do cotidiano.
+
+Competências desenvolvidas
+
+Durante este projeto foram desenvolvidas habilidades em:
+
+Engenharia de Prompts;
+Organização do conhecimento;
+Uso do NotebookLM;
+Curadoria de fontes confiáveis;
+Documentação técnica;
+Aprendizagem apoiada por IA.
+Conclusão
+
+Este projeto permitiu compreender como a qualidade dos prompts influencia diretamente os resultados obtidos por modelos de Inteligência Artificial Generativa. A utilização do NotebookLM mostrou-se uma excelente ferramenta para organizar conteúdos, comparar fontes e construir um material de estudo estruturado e reutilizável.
